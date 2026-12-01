@@ -16,6 +16,9 @@ from ct_event_engine.Websites.group_packages.creative_trade.creative_arts_worksh
 from ct_event_engine.Websites.group_packages.creative_trade.makehaven import (
     MakeHavenScraper,
 )
+from ct_event_engine.Websites.group_packages.libraries.institute_library import (
+    InstituteLibraryScraper,
+)
 from ct_event_engine.Websites.group_packages.museum.beinecke import BeineckeScraper
 from ct_event_engine.Websites.group_packages.music.cafe9 import Cafe9Scraper
 from ct_event_engine.Websites.group_packages.music.club_vandome import (
@@ -86,6 +89,15 @@ if __name__ == "__main__":
             MakeHavenScraper(
                 group_id=30,
                 default_image_id="cd8e8d67-04ad-471a-a275-2458acb704f6",
+            ),
+        ),
+        # libraries
+        CustomScraperJob(
+            "The Institute Library",
+            "Library",
+            InstituteLibraryScraper(
+                group_id=20,
+                default_image_id="0a1baa69-240f-462a-b398-40e1e5f552c8",
             ),
         ),
         # museum

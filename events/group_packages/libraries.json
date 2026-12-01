@@ -5,9 +5,9 @@
     "New Haven Library": {
       "family_friendly": true,
       "calendarIDs": [
-        "8qf27rmmeun7mat412odluuha11umbhm@import.calendar.google.com"
+        "https://nhfpl.libcal.com/ical_subscribe.php?src=p&cid=20143"
       ],
-      "calendarType": "GOOGLE_CAL",
+      "calendarType": "ICAL",
       "publisherInfo": {
         "mobilizon": {
           "groupID": 22,
@@ -30,34 +30,6 @@
         "description": "New Haven Free Public Library"
       },
       "onlineAddress": "https://nhfpl.org/"
-    },
-    "The Institute Library": {
-      "family_friendly": true,
-      "calendarIDs": [
-        "https://calendar.google.com/calendar/ical/ke5stbpohu2nb4qh3f1r9vgci4nv5knb%40import.calendar.google.com/public/basic.ics"
-      ],
-      "calendarType": "ICAL",
-      "publisherInfo": {
-        "mobilizon": {
-          "groupID": 20,
-          "defaultImageID": "0a1baa69-240f-462a-b398-40e1e5f552c8",
-          "defaultTags": [
-            "Library"
-          ]
-        }
-      },
-      "defaultLocation": {
-        "latitude": 41.30598129042223,
-        "longitude": -72.9246404880221,
-        "locality": "New Haven",
-        "postalCode": "06510",
-        "street": "847 Chapel St",
-        "country": "United States",
-        "region": "Connecticut",
-        "timezone": "America/New_York",
-        "description": "The Institute Library"
-      },
-      "onlineAddress": "https://institutelibrary.org/"
     }
   }
 }
